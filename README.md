@@ -30,6 +30,11 @@ Currently grinding **Java & JavaScript** · exploring **Web Dev** · obsessed wi
 
 
 ---
+## 🏆 GitHub Trophies
+
+![](https://github-profile-trophy.vercel.app/?username=aayushks38&theme=tokyonight&no-frame=true&margin-w=10)
+
+---
 
 ## 📫 Let's Connect
 
