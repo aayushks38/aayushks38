@@ -29,19 +29,9 @@ Currently grinding **Java & JavaScript** · exploring **Web Dev** · obsessed wi
 
 ---
 
-## 🗺️ The Roadmap
-
-- [x] HTML + CSS foundations — built interactive pages
-- [x] Core Java + JavaScript — OOP, arrays, DOM
-- [ ] 🔄 **Right now:** 100 Days of Web Projects (consistency > perfection)
-- [ ] React + Node.js + MongoDB — full-stack MERN
-- [ ] DSA mastery + first open source PR
-- [ ] 🎯 Internship / first dev role
-
----
-
 ## 📫 Let's Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/aayush-kumar-sinha)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aayush-kumar-sinha/)
 
 ---
 
