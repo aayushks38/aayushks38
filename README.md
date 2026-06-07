@@ -29,12 +29,6 @@ Currently grinding **Java & JavaScript** · exploring **Web Dev** · obsessed wi
 ![Open Source](https://img.shields.io/badge/Open%20Source-%E2%9D%A4-red?style=for-the-badge)
 
 
----
-## 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=aayushks38&theme=tokyonight&no-frame=true&margin-w=10)
-
----
 
 ## 📫 Let's Connect
 
